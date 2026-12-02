@@ -248,6 +248,7 @@ window.RODOKMEN = {
    "cert": "D",
    "notes": [
     "Oddací list 1963: narozen 24. 10. 1938 Orlová II, státní zaměstnanec, bydliště Karviná II-Doly č. 826. Rodiče Alois Opiol (nar. 14. 2. 1911 Dětmarovice, horník) a Aloisie roz. Sloviková (nar. 2. 3. 1916 Orlová I).",
+    "Při sňatku 1963 uveden jako „rozvedený“ – Anna byla jeho druhou manželkou. První manželka a datum prvního sňatku zatím neznámé.",
     "Svědci sňatku: Ludvík Opiol, horník, Orlová I č. 437 (příbuzenský vztah neznámý); Hubert Cyroň, řidič, Petrovice-Závada č. 123.",
     "Lukáš (e-mail 19. 11. 2026): zemřel 13. 12. 2014, bydlištěm Strahovice."
    ],
@@ -5796,7 +5797,7 @@ window.RODOKMEN = {
    "b": {
     "date": "14. 2. 1911",
     "year": 1911,
-    "place": "Dětmarovice"
+    "place": "Dětmarovice, okr. Karviná"
    },
    "alive": false,
    "occ": "horník (1963)",
