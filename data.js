@@ -5804,11 +5804,11 @@ window.RODOKMEN = {
    "marriage": "s Aloisií roz. Slovikovou (datum a místo neznámé)",
    "notes": [
     "Křest (německy): Alois, narozen 14. 2., pokřtěn 19. 2. 1911, Dětmarovice č. 61, římskokatolický, manželský. Křtil kooperátor Augustin Pazdziora, porodní bába Anna Zoremba (?). Kmotři: Paul Brachaczek, chalupník (Häusler), a Anna, jeho manželka.",
-    "Otec Josef Opiol, horník, syn Paula Opiola a Anny roz. Klais (?), nar. 13. 3. 1871 (?) v Bludovicích (okr. Těšín). Matka Agnes roz. Grabiec, dcera Mathiase Grabiece a Magdaleny roz. Bardoń, nar. 25. 3. 1873 v Karviné. Rodiče oddáni v Karviné 18. 2. 1895.",
+    "Otec Josef Opiol, horník, syn Paula Opiola a Anny roz. Klais, nar. 13. 3. 1871 v Bludovicích (okr. Těšín). Matka Agnes roz. Grabiec, dcera Mathiase Grabiece a Magdaleny roz. Bardoń, nar. 25. 3. 1873 v Karviné. Rodiče oddáni v Karviné 18. 2. 1895.",
     "Oddací list syna Vladislava (1963): Alois Opiol, nar. 14. 2. 1911 Dětmarovice, horník – shoduje se s křtem."
    ],
    "sources": [
-    "ZA Opava, Sbírka matrik, N Dětmarovice (Geburts- und Taufbuch), rok 1911, fol. 312, poř. č. 16 – křest Aloise Opiola (digi.archives.cz; signatura a číslo snímku doplnit; snímky obrazovky uživatele 2. 12. 2026)",
+    "ZA Opava, NAD 165 Sbírka matrik Severomoravského kraje I, sign. F II 3, inv. 13233, N Dětmarovice, Koukolná 1897–1911, snímek 313, fol. 312, poř. č. 16 – křest Aloise Opiola 1911 (digi.archives.cz)",
     "Oddací list, Rada MNV Petrovice u Karviné, 12. 1. 1963 (tiskopis SEVT 03 003 0) – sňatek Vladislava Opiola a Anny Matuszyńské; originál v rodině, foto uživatele 2. 12. 2026"
    ],
    "scans": [
@@ -5876,10 +5876,10 @@ window.RODOKMEN = {
    "occ": "horník (1911)",
    "marriage": "18. 2. 1895, Karviná – s Agnes (Anežkou) Grabiecovou",
    "notes": [
-    "Ze zápisu o křtu syna Aloise 1911: horník, syn Paula Opiola a Anny roz. Klais (?), narozen v Bludovicích (Bludowitz, okr. Těšín) 13. 3. 1871 (poslední číslice roku na okraji sloupce, čtení 1871 (?)). V roce 1911 bydliště Dětmarovice č. 61."
+    "Ze zápisu o křtu syna Aloise 1911: horník, syn Paula Opiola a Anny roz. Klais, narozen v Bludovicích (Bludowitz, okr. Těšín) 13. 3. 1871. V roce 1911 bydliště Dětmarovice č. 61."
    ],
    "sources": [
-    "ZA Opava, Sbírka matrik, N Dětmarovice (Geburts- und Taufbuch), rok 1911, fol. 312, poř. č. 16 – křest Aloise Opiola (digi.archives.cz; signatura a číslo snímku doplnit; snímky obrazovky uživatele 2. 12. 2026)"
+    "ZA Opava, NAD 165 Sbírka matrik Severomoravského kraje I, sign. F II 3, inv. 13233, N Dětmarovice, Koukolná 1897–1911, snímek 313, fol. 312, poř. č. 16 – křest Aloise Opiola 1911 (digi.archives.cz)"
    ],
    "scans": [
     {
@@ -5915,7 +5915,7 @@ window.RODOKMEN = {
     "Ze zápisu o křtu syna Aloise 1911: Agnes roz. Grabiec, dcera Mathiase Grabiece a Magdaleny roz. Bardoń, narozena v Karviné 25. 3. 1873; oddána v Karviné 18. 2. 1895 („cop. Karwin 18/2 1895“)."
    ],
    "sources": [
-    "ZA Opava, Sbírka matrik, N Dětmarovice (Geburts- und Taufbuch), rok 1911, fol. 312, poř. č. 16 – křest Aloise Opiola (digi.archives.cz; signatura a číslo snímku doplnit; snímky obrazovky uživatele 2. 12. 2026)"
+    "ZA Opava, NAD 165 Sbírka matrik Severomoravského kraje I, sign. F II 3, inv. 13233, N Dětmarovice, Koukolná 1897–1911, snímek 313, fol. 312, poř. č. 16 – křest Aloise Opiola 1911 (digi.archives.cz)"
    ],
    "scans": [
     {
@@ -5949,7 +5949,7 @@ window.RODOKMEN = {
     "Otec Josefa Opiola (nar. 1871 Bludovice); uveden v zápisu o křtu vnuka Aloise 1911. Rok narození je odhad."
    ],
    "sources": [
-    "ZA Opava, Sbírka matrik, N Dětmarovice (Geburts- und Taufbuch), rok 1911, fol. 312, poř. č. 16 – křest Aloise Opiola (digi.archives.cz; signatura a číslo snímku doplnit; snímky obrazovky uživatele 2. 12. 2026)"
+    "ZA Opava, NAD 165 Sbírka matrik Severomoravského kraje I, sign. F II 3, inv. 13233, N Dětmarovice, Koukolná 1897–1911, snímek 313, fol. 312, poř. č. 16 – křest Aloise Opiola 1911 (digi.archives.cz)"
    ],
    "scans": [
     {
@@ -5961,7 +5961,7 @@ window.RODOKMEN = {
   {
    "id": "annaKlais",
    "name": "Anna Opiolová",
-   "maiden": "Klaisová (Klais) (?)",
+   "maiden": "Klaisová (Klais)",
    "line": "opiol",
    "cert": "M",
    "alive": false,
@@ -5972,10 +5972,10 @@ window.RODOKMEN = {
     "approx": true
    },
    "notes": [
-    "Matka Josefa Opiola; rodné příjmení čteno „Klais“ (?) v zápisu o křtu vnuka Aloise 1911. Rok narození je odhad."
+    "Matka Josefa Opiola; rodné příjmení „Klais“ podle zápisu o křtu vnuka Aloise 1911. Rok narození je odhad."
    ],
    "sources": [
-    "ZA Opava, Sbírka matrik, N Dětmarovice (Geburts- und Taufbuch), rok 1911, fol. 312, poř. č. 16 – křest Aloise Opiola (digi.archives.cz; signatura a číslo snímku doplnit; snímky obrazovky uživatele 2. 12. 2026)"
+    "ZA Opava, NAD 165 Sbírka matrik Severomoravského kraje I, sign. F II 3, inv. 13233, N Dětmarovice, Koukolná 1897–1911, snímek 313, fol. 312, poř. č. 16 – křest Aloise Opiola 1911 (digi.archives.cz)"
    ],
    "scans": [
     {
@@ -6001,7 +6001,7 @@ window.RODOKMEN = {
     "Otec Agnes Opiolové roz. Grabiec (nar. 1873 Karviná); uveden v zápisu o křtu vnuka Aloise 1911. Rok narození je odhad."
    ],
    "sources": [
-    "ZA Opava, Sbírka matrik, N Dětmarovice (Geburts- und Taufbuch), rok 1911, fol. 312, poř. č. 16 – křest Aloise Opiola (digi.archives.cz; signatura a číslo snímku doplnit; snímky obrazovky uživatele 2. 12. 2026)"
+    "ZA Opava, NAD 165 Sbírka matrik Severomoravského kraje I, sign. F II 3, inv. 13233, N Dětmarovice, Koukolná 1897–1911, snímek 313, fol. 312, poř. č. 16 – křest Aloise Opiola 1911 (digi.archives.cz)"
    ],
    "scans": [
     {
@@ -6027,7 +6027,7 @@ window.RODOKMEN = {
     "Matka Agnes Opiolové; uvedena v zápisu o křtu vnuka Aloise 1911. Rok narození je odhad."
    ],
    "sources": [
-    "ZA Opava, Sbírka matrik, N Dětmarovice (Geburts- und Taufbuch), rok 1911, fol. 312, poř. č. 16 – křest Aloise Opiola (digi.archives.cz; signatura a číslo snímku doplnit; snímky obrazovky uživatele 2. 12. 2026)"
+    "ZA Opava, NAD 165 Sbírka matrik Severomoravského kraje I, sign. F II 3, inv. 13233, N Dětmarovice, Koukolná 1897–1911, snímek 313, fol. 312, poř. č. 16 – křest Aloise Opiola 1911 (digi.archives.cz)"
    ],
    "scans": [
     {
