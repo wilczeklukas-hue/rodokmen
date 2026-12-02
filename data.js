@@ -31,6 +31,11 @@ window.RODOKMEN = {
    "id": "szymanski",
    "name": "Szymański",
    "color": "#3a8f8a"
+  },
+  {
+   "id": "slovik",
+   "name": "Slovik",
+   "color": "#a0527a"
   }
  ],
  "people": [
@@ -240,42 +245,57 @@ window.RODOKMEN = {
   },
   {
    "maiden": "",
-   "cert": "R",
+   "cert": "D",
    "notes": [
-    "Lukáš (e-mail 19. 11. 2026): zemřel 13. 12. 2014, bydlištěm Strahovice.",
-    "web_opi1: rodiče z veřejného webu nezjištěni (Strahovický zpravodaj od 2018, hroby, parte – nic). Prameny: fara Strahovice až od 1921 (dříve fara Krzanowice, PL); civilní matrika Standesamt Kuchelna (Chuchelná), civ. matriky Hlučínska 1874–1937 na FamilySearch (sbírka 2207717, bez indexu). Narození 1938 → jen matriční úřad / fara Strahovice; potřeba jména rodičů od rodiny (Darja: rodný/oddací list Vladislava)."
+    "Oddací list 1963: narozen 24. 10. 1938 Orlová II, státní zaměstnanec, bydliště Karviná II-Doly č. 826. Rodiče Alois Opiol (nar. 14. 2. 1911 Dětmarovice, horník) a Aloisie roz. Sloviková (nar. 2. 3. 1916 Orlová I).",
+    "Svědci sňatku: Ludvík Opiol, horník, Orlová I č. 437 (příbuzenský vztah neznámý); Hubert Cyroň, řidič, Petrovice-Závada č. 123.",
+    "Lukáš (e-mail 19. 11. 2026): zemřel 13. 12. 2014, bydlištěm Strahovice."
    ],
    "sources": [
+    "Oddací list, Rada MNV Petrovice u Karviné, 12. 1. 1963 (tiskopis SEVT 03 003 0) – sňatek Vladislava Opiola a Anny Matuszyńské; originál v rodině, foto uživatele 2. 12. 2026",
     "Rodinná paměť – sdělení Lukáše Wilczka (15. 10. 2026)",
     "Rodinná informace – Lukáš Wilczek, e-mail 19. 11. 2026"
    ],
-   "scans": [],
+   "scans": [
+    {
+     "f": "img/1963_oddaci_list_vladislav_opiol_anna.jpg",
+     "t": "Oddací list Vladislava Opiola a Anny Matuszyńské, 12. 1. 1963"
+    }
+   ],
    "id": "vladislavO",
    "name": "Vladislav Opiol",
    "line": "opiol",
    "b": {
     "date": "24. 10. 1938",
     "year": 1938,
-    "place": ""
+    "place": "Orlová, okr. Karviná (zápis: Orlová II)"
    },
    "alive": false,
    "d": {
     "date": "13. 12. 2014",
     "year": 2014,
     "place": ""
-   }
+   },
+   "father": "aloisOp",
+   "mother": "aloisieS",
+   "occ": "státní zaměstnanec (1963)",
+   "marriage": "12. 1. 1963, Petrovice u Karviné – s Annou Matuszyńskou"
   },
   {
    "maiden": "Matušinská",
    "cert": "M",
    "notes": [
     "Zápis o narození (německy): Anna, narozena 16. 6., pokřtěna 29. 6. 1941, Závada č. 54, římskokatolická, manželská. Křtil kaplan Adolf Król. Porodní bába Christine Ptaczek (?).",
+    "Rodný a křestní list (řk. fara Petrovice, 1946) potvrzuje zápis: narozena 16. 6. 1941, pokřtěna 29. 6. 1941, Závada č. 54; otec Evžen Matuszyński, syn Jana a Albíny roz. Drapa; matka Natálie Grzonková, dcera Antonína Grzonky a Angely roz. Stadeczek; rodiče oddáni 18. 11. 1934 v Petrovicích.",
     "Otec: Eugen Matuszyński, železničář (Eisenbahner), syn Johanna Matuszyńského a Albíny roz. Drapka, nar. 9. 5. 1908 „in Zawada“. Matka: Natalie Grzonka, dcera Antona Grzonky a Angely roz. Stadeczek, nar. 21. 8. 1912 v Závadě. Rodiče oddáni 18. 11. 1934 v Petrovicích (ex Zawada).",
-    "Kmotři: Romuald Matuszyński (?), železničář ze Závady; Marie Wiezykel (?), manželka Jaroslava Wiezykela (?) ze Závady.",
+    "Sňatek 12. 1. 1963 v Petrovicích u Karviné (oddací list MNV): nevěsta svobodná, jeřábnice, bydliště Petrovice-Závada č. 123, narozena 16. 6. 1941 Závada. Dohoda o příjmení „Opiol“.",
+    "Kmotři: Romuald Matuszyński (?), železničář ze Závady; Marie Wiezykel (?), manželka Jaroslava Wiezykela (?) ze Závady. Rodný a křestní list 1946 píše kmotru „Wierzchlová (?) Marie ze Závady“ a porodní bábu „Ptoszková (?)“.",
     "Rodina (R) uvádí místo narození Karviná – zápis je v knize narozených Závady (Petrovice u Karviné), dům č. 54 = dům Grzonků (bydliště Natálie při sňatku 1934)."
    ],
    "sources": [
     "Obecní úřad Petrovice u Karviné, matrika – kniha narozených (Závada) 1941, pag. 60, poř. č. 5; sken zápisu zaslán matrikářkou e-mailem 20. 11. 2026",
+    "Rodný a křestní list č. 172/46, Řk. farní úřad Petrovice u Karviné (děkanství Fryštát), Sv. V, list 60, vystaven 16. ? 1946 kaplanem A. Królem; originál v rodině, foto uživatele 2. 12. 2026",
+    "Oddací list, Rada MNV Petrovice u Karviné, 12. 1. 1963 (tiskopis SEVT 03 003 0) – sňatek Vladislava Opiola a Anny Matuszyńské; originál v rodině, foto uživatele 2. 12. 2026",
     "Rodinná paměť – sdělení Lukáše Wilczka (15. 10. 2026)"
    ],
    "scans": [
@@ -286,6 +306,14 @@ window.RODOKMEN = {
     {
      "f": "img/1941_narozeni_anna_matusinska_2.jpg",
      "t": "Narození Anny 1941 – pravá strana (rodiče, kmotři, sňatek rodičů)"
+    },
+    {
+     "f": "img/1946_rodny_list_anna_matusinska.jpg",
+     "t": "Rodný a křestní list Anny, 1946 (fara Petrovice)"
+    },
+    {
+     "f": "img/1963_oddaci_list_vladislav_opiol_anna.jpg",
+     "t": "Oddací list Vladislava Opiola a Anny Matuszyńské, 12. 1. 1963"
     }
    ],
    "id": "annaM",
@@ -297,7 +325,9 @@ window.RODOKMEN = {
     "place": "Závada č. 54, Petrovice u Karviné"
    },
    "father": "evzenM",
-   "mother": "natalieM"
+   "mother": "natalieM",
+   "occ": "jeřábnice (1963)",
+   "marriage": "12. 1. 1963, Petrovice u Karviné – s Vladislavem Opiolem"
   },
   {
    "maiden": "",
@@ -305,14 +335,16 @@ window.RODOKMEN = {
    "notes": [
     "Křest: narozen 9. 5. 1908, pokřtěn 17. 5. 1908 v Doubravě (fol. 337), dům č. 369, jméno „Eugen“, manželský. Kmotři: Franz Matuszyński, svobodný tovární dělník v Hrušově; Francisca Drapka, svobodná chalupnická dcera v Závadě. Přípis na okraji: oddán v Petrovicích 18. 11. 1934 s Natálií Grzonkovou.",
     "V oddacím zápise 1934 psán Matuszyński (čtení ?), bydliště Závada č. 69. Přípisem z 3. 3. 1937 podle výnosu zemského úřadu v Brně z 2. 3. 1937 opraven způsob psaní příjmení na „Matušinský“.",
-    "ROZPOR místa narození: zápis o narození dcery Anny 1941 uvádí „geb. am 9. V. 1908 in Zawada“; křestní zápis 1908 (F III 6, fol. 337) = Doubrava č. 369. Platí křest (Doubrava). V roce 1941 železničář, bydliště Závada č. 54."
+    "ROZPOR místa narození: zápis o narození dcery Anny 1941 uvádí „geb. am 9. V. 1908 in Zawada“; křestní zápis 1908 (F III 6, fol. 337) = Doubrava č. 369. Závadu uvádí i oddací list dcery Anny 1963 („nar. 9. 5. 1908 Závada“). Platí křest (Doubrava). V roce 1941 železničář, bydliště Závada č. 54."
    ],
    "sources": [
     "ZA Opava, NAD 165 Sbírka matrik Severomoravského kraje I, sign. F VIII 18, inv. 18470, O Petrovice u Karviné, Prstná, Závada 1859–1949, snímek 239, sňatek 18. 11. 1934 (digi.archives.cz)",
     "ZA Opava, NAD 165 Sbírka matrik Severomoravského kraje I, sign. F VIII 18, inv. 18470, O Petrovice u Karviné, Prstná, Závada 1859–1949, snímek 223, sňatek 9. 7. 1907 Jan Matuszyński × Albína Drapková (digi.archives.cz)",
     "ZA Opava, NAD 165 Sbírka matrik Severomoravského kraje I, sign. F III 6, inv. 11851, N Doubrava 1898–1910, snímek 179, fol. 337, křest Eugena Matuszyńského 1908 (digi.archives.cz)",
     "ZA Opava, NAD 165 Sbírka matrik Severomoravského kraje I, sign. F VIII 10, inv. 2797, N Petrovice u Karviné, Prstná, Závada 1859–1909, oddíl Závada, snímek 258, křest Albíny Drapkové 1881 (digi.archives.cz)",
-    "Obecní úřad Petrovice u Karviné, matrika – kniha narozených (Závada) 1941, pag. 60, poř. č. 5; sken zápisu zaslán matrikářkou e-mailem 20. 11. 2026"
+    "Obecní úřad Petrovice u Karviné, matrika – kniha narozených (Závada) 1941, pag. 60, poř. č. 5; sken zápisu zaslán matrikářkou e-mailem 20. 11. 2026",
+    "Rodný a křestní list č. 172/46, Řk. farní úřad Petrovice u Karviné (děkanství Fryštát), Sv. V, list 60, vystaven 16. ? 1946 kaplanem A. Królem; originál v rodině, foto uživatele 2. 12. 2026",
+    "Oddací list, Rada MNV Petrovice u Karviné, 12. 1. 1963 (tiskopis SEVT 03 003 0) – sňatek Vladislava Opiola a Anny Matuszyńské; originál v rodině, foto uživatele 2. 12. 2026"
    ],
    "scans": [
     {
@@ -334,6 +366,14 @@ window.RODOKMEN = {
     {
      "f": "img/1941_narozeni_anna_matusinska_2.jpg",
      "t": "Narození dcery Anny, 16. 6. 1941, Závada"
+    },
+    {
+     "f": "img/1946_rodny_list_anna_matusinska.jpg",
+     "t": "Rodný a křestní list dcery Anny, 1946"
+    },
+    {
+     "f": "img/1963_oddaci_list_vladislav_opiol_anna.jpg",
+     "t": "Oddací list dcery Anny, 12. 1. 1963"
     }
    ],
    "id": "evzenM",
@@ -348,7 +388,7 @@ window.RODOKMEN = {
    "marriage": "18. 11. 1934, Závada (farnost Petrovice u Karviné) – s Natálií Grzonkovou",
    "father": "janM",
    "mother": "albinaD",
-   "occ": "železničář (1941)"
+   "occ": "železničář (1941), zámečník ČSD (1963)"
   },
   {
    "maiden": "Grzonková",
@@ -363,7 +403,9 @@ window.RODOKMEN = {
     "ZA Opava, NAD 165 Sbírka matrik Severomoravského kraje I, sign. F VIII 10, inv. 2797, N Petrovice u Karviné, Prstná, Závada 1859–1909, oddíl Závada, snímek 260, křest Antonína Grzonky 1883 (digi.archives.cz)",
     "ZA Opava, NAD 165 Sbírka matrik Severomoravského kraje I, sign. F VIII 10, inv. 2797, N Petrovice u Karviné, Prstná, Závada 1859–1909, oddíl Závada, snímek 271, křest Angely Stadeczkové 1889 (digi.archives.cz)",
     "ZA Opava, NAD 165 Sbírka matrik Severomoravského kraje I, sign. F VIII 21, inv. 18473, Z Petrovice u Karviné, Prstná, Závada 1859–1949, snímek 185 (Závada 1933–1934), úmrtí otce Antonína 1934 (digi.archives.cz)",
-    "Obecní úřad Petrovice u Karviné, matrika – kniha narozených (Závada) 1941, pag. 60, poř. č. 5; sken zápisu zaslán matrikářkou e-mailem 20. 11. 2026"
+    "Obecní úřad Petrovice u Karviné, matrika – kniha narozených (Závada) 1941, pag. 60, poř. č. 5; sken zápisu zaslán matrikářkou e-mailem 20. 11. 2026",
+    "Rodný a křestní list č. 172/46, Řk. farní úřad Petrovice u Karviné (děkanství Fryštát), Sv. V, list 60, vystaven 16. ? 1946 kaplanem A. Królem; originál v rodině, foto uživatele 2. 12. 2026",
+    "Oddací list, Rada MNV Petrovice u Karviné, 12. 1. 1963 (tiskopis SEVT 03 003 0) – sňatek Vladislava Opiola a Anny Matuszyńské; originál v rodině, foto uživatele 2. 12. 2026"
    ],
    "scans": [
     {
@@ -389,6 +431,14 @@ window.RODOKMEN = {
     {
      "f": "img/1941_narozeni_anna_matusinska_2.jpg",
      "t": "Narození dcery Anny, 16. 6. 1941, Závada"
+    },
+    {
+     "f": "img/1946_rodny_list_anna_matusinska.jpg",
+     "t": "Rodný a křestní list dcery Anny, 1946"
+    },
+    {
+     "f": "img/1963_oddaci_list_vladislav_opiol_anna.jpg",
+     "t": "Oddací list dcery Anny, 12. 1. 1963"
     }
    ],
    "id": "natalieM",
@@ -402,7 +452,8 @@ window.RODOKMEN = {
    },
    "marriage": "18. 11. 1934, Závada (farnost Petrovice u Karviné) – s Evženem Matušinským",
    "father": "antoninG",
-   "mother": "ludmilaS"
+   "mother": "ludmilaS",
+   "occ": "v domácnosti (1963)"
   },
   {
    "id": "janM",
@@ -5735,6 +5786,60 @@ window.RODOKMEN = {
      "t": "Zápis o úmrtí dcery Růženy 1966"
     }
    ]
+  },
+  {
+   "id": "aloisOp",
+   "name": "Alois Opiol",
+   "maiden": "",
+   "line": "opiol",
+   "cert": "D",
+   "b": {
+    "date": "14. 2. 1911",
+    "year": 1911,
+    "place": "Dětmarovice"
+   },
+   "alive": false,
+   "occ": "horník (1963)",
+   "marriage": "s Aloisií roz. Slovikovou (datum a místo neznámé)",
+   "notes": [
+    "Údaje z oddacího listu syna Vladislava (1963): Alois Opiol, nar. 14. 2. 1911 Dětmarovice, horník."
+   ],
+   "sources": [
+    "Oddací list, Rada MNV Petrovice u Karviné, 12. 1. 1963 (tiskopis SEVT 03 003 0) – sňatek Vladislava Opiola a Anny Matuszyńské; originál v rodině, foto uživatele 2. 12. 2026"
+   ],
+   "scans": [
+    {
+     "f": "img/1963_oddaci_list_vladislav_opiol_anna.jpg",
+     "t": "Oddací list syna Vladislava, 12. 1. 1963"
+    }
+   ]
+  },
+  {
+   "id": "aloisieS",
+   "name": "Aloisie Opiolová",
+   "maiden": "Sloviková",
+   "line": "slovik",
+   "cert": "D",
+   "b": {
+    "date": "2. 3. 1916",
+    "year": 1916,
+    "place": "Orlová, okr. Karviná (zápis: Orlová I)"
+   },
+   "alive": false,
+   "occ": "v domácnosti (1963)",
+   "marriage": "s Aloisem Opiolem (datum a místo neznámé)",
+   "notes": [
+    "Údaje z oddacího listu syna Vladislava (1963): Aloisie roz. Sloviková, nar. 2. 3. 1916 Orlová I, v domácnosti. Příjmení psáno strojem „Sloviková“ (polsky snad Słowik – neověřeno)."
+   ],
+   "sources": [
+    "Oddací list, Rada MNV Petrovice u Karviné, 12. 1. 1963 (tiskopis SEVT 03 003 0) – sňatek Vladislava Opiola a Anny Matuszyńské; originál v rodině, foto uživatele 2. 12. 2026"
+   ],
+   "scans": [
+    {
+     "f": "img/1963_oddaci_list_vladislav_opiol_anna.jpg",
+     "t": "Oddací list syna Vladislava, 12. 1. 1963"
+    }
+   ]
   }
  ],
  "places": [],
@@ -5747,7 +5852,7 @@ window.RODOKMEN = {
   {
    "line": "opiol",
    "title": "Opiolovi",
-   "text": "Matčina větev z Karviné. Darja roz. Opiolová (nar. 1963 v Karviné-Ráji), dcera Vladislava Opiola (nar. 1938)."
+   "text": "Matčina větev z Orlové. Vladislav Opiol se narodil v roce 1938 v Orlové jako syn horníka Aloise Opiola (nar. 1911 v Dětmarovicích) a Aloisie roz. Slovikové (nar. 1916 v Orlové). V lednu 1963 se v Petrovicích u Karviné oženil s Annou Matušinskou ze Závady; dcera Darja se narodila v srpnu 1963 v Karviné-Ráji."
   },
   {
    "line": "matusinsky",

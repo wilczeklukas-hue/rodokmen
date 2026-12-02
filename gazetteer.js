@@ -12,6 +12,7 @@ window.GAZETTEER = {
   'Godów': { lat: 49.921, lon: 18.477, region: 'Polsko, woj. śląskie (Těšínsko)' },
   'Karviná-Ráj': { lat: 49.845, lon: 18.565, region: 'okr. Karviná', note: 'poloha části obce přibližná' },
   'Dětmarovice': { lat: 49.894, lon: 18.461, region: 'okr. Karviná' },
+  'Orlová': { lat: 49.845, lon: 18.430, region: 'okr. Karviná', note: 'v zápisech 1963 Orlová I a Orlová II' },
   'Zebrzydowice': { lat: 49.878, lon: 18.611, region: 'Polsko, woj. śląskie (Těšínsko), něm. Seibersdorf', note: 'ztotožnění z „…bersdorf“ nejisté' },
   'Petrovice u Karviné': { lat: 49.896, lon: 18.549, region: 'okr. Karviná' },
   'Fryštát': { lat: 49.854, lon: 18.542, region: 'dnes část Karviné' },
