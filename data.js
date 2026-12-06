@@ -658,7 +658,7 @@ window.RODOKMEN = {
     "KANDIDÁT na bratra (K): Antoni Wilczek, zámečník ve Fryštátu, se ženou Anielou kmotr syna 1927 – stejné příjmení, povolání i místo, příbuzenství v zápisu uvedeno není."
    ],
    "sources": [
-    "ZA Opava, NAD 165 Sbírka matrik Severomoravského kraje I, sign. F IV 23, inv. 2751, N Bonkov, Fryštát, Mizerov, Špluchov, Vydmuchov 1859–1905, fol. 506, Fryštát 1894 – křest Františka Jana Wilczka (digi.archives.cz; číslo snímku doplnit); nalezeno přes rejstřík F IV 27 (inv. 2755), snímek 300",
+    "ZA Opava, NAD 165 Sbírka matrik Severomoravského kraje I, sign. F IV 23, inv. 2751, N Bonkov, Fryštát, Mizerov, Špluchov, Vydmuchov 1859–1905, snímek 254, fol. 506, Fryštát 1894 – křest Františka Jana Wilczka (digi.archives.cz); nalezeno přes rejstřík F IV 27 (inv. 2755), snímek 300",
     "Zápis o úmrtí Františka Wilczka, MÚ Karviná, kniha úmrtí, sv. 16, r. 1968, str. 7, poř. č. 363 (doslovná fotokopie vydaná 2. 12. 2026)",
     "Zápis o narození Františka Antonína Wilczka, MÚ Karviná, kniha narození, sv. XI, r. 1927, str. 142, poř. č. 23 (doslovná fotokopie vydaná 2. 12. 2026)",
     "Zápis o narození Aloise Wilczka, MÚ Karviná, kniha narození 1954, poř. č. 460 (kopie zápisu zaslaná úřadem, 11. 11. 2026)",
@@ -5689,10 +5689,11 @@ window.RODOKMEN = {
     "Křest syna Františka 1894: Franz Wilczek, topič (Heizer), narozen ve Fryštátu; manželka Johanna roz. Wlaka. Rodiče otce zápis neuvádí.",
     "Uveden i v zápisu o narození vnuka 1927 (Franciszek) a v zápisu o úmrtí syna 1968 (František). Tři generace po sobě nesly jméno František.",
     "Rok narození je odhad podle dítěte.",
-    "KANDIDÁT (K): F IV 23 fol. 106 – Franz, narozen 29. 5., pokřtěn 2. 6. 1867, Mizerov č. 7; otec Franz Wilczek, podruh (Inmann); matka Magdalena, dcera Franze Musiolka; kmotři Johann Pietzyk, chalupník v Zebrzydowicích (Seibersdorf), a Mariana Badura z Fryštátu. Vazba jen podle jména a roku – potvrdí oddací zápis Franz Wilczek × Johanna Wlaka (věk a rodiče ženicha). Pozor: ve Fryštátu žili kolem 1894–1900 nejméně dva otcové Franz Wilczek (druhý s manželkou Johannou roz. Piekník)."
+    "Snímek 254, fol. 507: Karolina Rosalia, narozena 4. 7., pokřtěna 8. 7. 1894 ve stejném domě Fryštát č. 229 († 16. 9. 1895). Otec Franz Wilczek, domkář (Häusler), narozen ve Fryštátu; matka Johanna, dcera Johanna Piekníka, zahradníka (?) v Zebrzydowicích (Seibersdorf); kmotři Franz Wojsławka (?), podruh ve Fryštátu, a Marianna Dymarz (?) ze Zebrzydowic. Dítě se narodilo jen 3 týdny po Františku Janovi, takže jde o jinou matku: v domě č. 229 žily současně dvě rodiny Franze Wilczka. Obě manželky pocházely ze Zebrzydowic a matka Johanny Wlakové byla roz. Piekník. Rodiny byly nejspíš příbuzné (K).",
+    "KANDIDÁT (K): F IV 23 fol. 106 – Franz, narozen 29. 5., pokřtěn 2. 6. 1867, Mizerov č. 7; otec Franz Wilczek, podruh (Inmann); matka Magdalena, dcera Franze Musiolka; kmotři Johann Pietzyk, chalupník v Zebrzydowicích (Seibersdorf), a Mariana Badura z Fryštátu. Vazba jen podle jména a roku – potvrdí oddací zápis Franz Wilczek × Johanna Wlaka (věk a rodiče ženicha)."
    ],
    "sources": [
-    "ZA Opava, NAD 165 Sbírka matrik Severomoravského kraje I, sign. F IV 23, inv. 2751, N Bonkov, Fryštát, Mizerov, Špluchov, Vydmuchov 1859–1905, fol. 506, Fryštát 1894 – křest Františka Jana Wilczka (digi.archives.cz; číslo snímku doplnit); nalezeno přes rejstřík F IV 27 (inv. 2755), snímek 300",
+    "ZA Opava, NAD 165 Sbírka matrik Severomoravského kraje I, sign. F IV 23, inv. 2751, N Bonkov, Fryštát, Mizerov, Špluchov, Vydmuchov 1859–1905, snímek 254, fol. 506, Fryštát 1894 – křest Františka Jana Wilczka (digi.archives.cz); nalezeno přes rejstřík F IV 27 (inv. 2755), snímek 300",
     "Zápis o úmrtí Františka Wilczka, MÚ Karviná, kniha úmrtí, sv. 16, r. 1968, str. 7, poř. č. 363 (doslovná fotokopie vydaná 2. 12. 2026)",
     "Zápis o narození Františka Antonína Wilczka, MÚ Karviná, kniha narození, sv. XI, r. 1927, str. 142, poř. č. 23 (doslovná fotokopie vydaná 2. 12. 2026)",
     "ZA Opava, NAD 165 Sbírka matrik Severomoravského kraje I, sign. F IV 23, inv. 2751, N Bonkov, Fryštát, Mizerov, Špluchov, Vydmuchov 1859–1905, snímek 54, fol. 106–107, rok 1867 (digi.archives.cz)"
@@ -5728,11 +5729,11 @@ window.RODOKMEN = {
    "notes": [
     "Křest (německy, F IV 23 fol. 107): Johanna, narozena 21. 6., pokřtěna 23. 6. 1867, Špluchov č. 18, římskokatolická, manželská; křtil Żmijka. Otec Anton Wlaka, podruh (Inmann); matka Josefa, dcera Franze Piekníka. Kmotři: Johann Pieknik, chalupník v Zebrzydowicích (Seibersdorf), a Lucia (?) Uherek (?), svobodná děvečka ve Fryštátu.",
     "Ztotožnění (D): v zápisu o křtu syna Františka 1894 je Johanna dcerou Antona Wlaky, podruha v Zebrzydowicích; rejstřík F IV 27 uvádí v letech 1859–1906 jedinou Johannu Wlaku (otec Anton). Zápis 1927 „Joanny z Wlaków“, zápis 1968 „Jana roz. Wlaková“.",
-    "Rodina matky Piekník pochází ze Zebrzydowic. Druhý fryštátský Franz Wilczek (děti 1894–1900) měl manželku Johannu roz. Piekník – možné příbuzenství (K)."
+    "Rodina matky Piekník pochází ze Zebrzydowic. Druhý fryštátský Franz Wilczek (děti 1894–1900) měl manželku Johannu roz. Piekník, dceru Johanna Piekníka, a v roce 1894 bydlel ve stejném domě Fryštát č. 229 (křest Karoliny Rosalie, F IV 23 fol. 507) → příbuzenství pravděpodobné (K)."
    ],
    "sources": [
     "ZA Opava, NAD 165 Sbírka matrik Severomoravského kraje I, sign. F IV 23, inv. 2751, N Bonkov, Fryštát, Mizerov, Špluchov, Vydmuchov 1859–1905, snímek 54, fol. 106–107, rok 1867 (digi.archives.cz)",
-    "ZA Opava, NAD 165 Sbírka matrik Severomoravského kraje I, sign. F IV 23, inv. 2751, N Bonkov, Fryštát, Mizerov, Špluchov, Vydmuchov 1859–1905, fol. 506, Fryštát 1894 – křest Františka Jana Wilczka (digi.archives.cz; číslo snímku doplnit); nalezeno přes rejstřík F IV 27 (inv. 2755), snímek 300",
+    "ZA Opava, NAD 165 Sbírka matrik Severomoravského kraje I, sign. F IV 23, inv. 2751, N Bonkov, Fryštát, Mizerov, Špluchov, Vydmuchov 1859–1905, snímek 254, fol. 506, Fryštát 1894 – křest Františka Jana Wilczka (digi.archives.cz); nalezeno přes rejstřík F IV 27 (inv. 2755), snímek 300",
     "Zápis o úmrtí Františka Wilczka, MÚ Karviná, kniha úmrtí, sv. 16, r. 1968, str. 7, poř. č. 363 (doslovná fotokopie vydaná 2. 12. 2026)",
     "Zápis o narození Františka Antonína Wilczka, MÚ Karviná, kniha narození, sv. XI, r. 1927, str. 142, poř. č. 23 (doslovná fotokopie vydaná 2. 12. 2026)"
    ],
@@ -6093,7 +6094,7 @@ window.RODOKMEN = {
     "Rejstřík F IV 27 uvádí děti otce Antona Wlaky ve fryštátské farnosti: Anton 1865 (fol. 85), Johanna 1867 Špluchov (fol. 107), Marianna 1870 (fol. 140), Karolina 1873 Mizerov (fol. 192), další dcera 1876 Fryštát (fol. 238) – shoda jmen (K)."
    ],
    "sources": [
-    "ZA Opava, NAD 165 Sbírka matrik Severomoravského kraje I, sign. F IV 23, inv. 2751, N Bonkov, Fryštát, Mizerov, Špluchov, Vydmuchov 1859–1905, fol. 506, Fryštát 1894 – křest Františka Jana Wilczka (digi.archives.cz; číslo snímku doplnit); nalezeno přes rejstřík F IV 27 (inv. 2755), snímek 300",
+    "ZA Opava, NAD 165 Sbírka matrik Severomoravského kraje I, sign. F IV 23, inv. 2751, N Bonkov, Fryštát, Mizerov, Špluchov, Vydmuchov 1859–1905, snímek 254, fol. 506, Fryštát 1894 – křest Františka Jana Wilczka (digi.archives.cz); nalezeno přes rejstřík F IV 27 (inv. 2755), snímek 300",
     "ZA Opava, NAD 165 Sbírka matrik Severomoravského kraje I, sign. F IV 23, inv. 2751, N Bonkov, Fryštát, Mizerov, Špluchov, Vydmuchov 1859–1905, snímek 54, fol. 106–107, rok 1867 (digi.archives.cz)"
    ],
    "scans": [
