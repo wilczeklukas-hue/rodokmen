@@ -6200,7 +6200,7 @@ window.RODOKMEN = {
     "Křest syna Franze 21. 5. 1866: Josef Wilczek, podruh (Inmann) v Mizerově č. 10; manželka Johanna, dcera Franze Oslizloka."
    ],
    "sources": [
-    "ZA Opava, NAD 165 Sbírka matrik Severomoravského kraje I, sign. F IV 17, inv. 2745, O Bonkov, Darkov, Fryštát, Mizerov, Nové Město, Ráj, Staré Město, Špluchov, Vydmuchov 1836–1880, str. 52, rok 1865, 1. zápis (digi.archives.cz; číslo snímku doplnit)",
+    "ZA Opava, NAD 165 Sbírka matrik Severomoravského kraje I, sign. F IV 17, inv. 2745, O Bonkov, Darkov, Fryštát, Mizerov, Nové Město, Ráj, Staré Město, Špluchov, Vydmuchov 1836–1880, snímek 53, str. 52, rok 1865, 1. zápis (digi.archives.cz)",
     "Fara Zebrzydowice Dolne (řk.), Księga małżeństw zawartych, str. 4 (roky 1890–1891), rok 1891 č. 1 – pozdější polský přepis na tiskopisu; foto stránky vloženo do inboxu 18. 12. 2026 (dotaz faře z 3. 12. 2026)",
     "ZA Opava, NAD 165 Sbírka matrik Severomoravského kraje I, sign. F IV 23, inv. 2751, N Bonkov, Fryštát, Mizerov, Špluchov, Vydmuchov 1859–1905, fol. 95, květen 1866 (digi.archives.cz; nalezeno přes rejstřík F IV 27, snímek 295)"
    ],
@@ -6245,7 +6245,7 @@ window.RODOKMEN = {
     "Matka Franze Wilczka: křest 1866 „Johanna geb. Franz Oslizlok“ (dcera Franze Oslizloka); oddací zápis syna 1891 (polský přepis) ji uvádí jako Joannu, příjmení tam špatně čitelné (dříve čteno „Szotek (?)“) – tvar odpovídá „Oślizłok“. Kmotra 1866 Marianna Oslizlok, svobodná děvečka z Fryštátu, byla nejspíš její sestra (K)."
    ],
    "sources": [
-    "ZA Opava, NAD 165 Sbírka matrik Severomoravského kraje I, sign. F IV 17, inv. 2745, O Bonkov, Darkov, Fryštát, Mizerov, Nové Město, Ráj, Staré Město, Špluchov, Vydmuchov 1836–1880, str. 52, rok 1865, 1. zápis (digi.archives.cz; číslo snímku doplnit)",
+    "ZA Opava, NAD 165 Sbírka matrik Severomoravského kraje I, sign. F IV 17, inv. 2745, O Bonkov, Darkov, Fryštát, Mizerov, Nové Město, Ráj, Staré Město, Špluchov, Vydmuchov 1836–1880, snímek 53, str. 52, rok 1865, 1. zápis (digi.archives.cz)",
     "ZA Opava, NAD 165 Sbírka matrik Severomoravského kraje I, sign. F IV 23, inv. 2751, N Bonkov, Fryštát, Mizerov, Špluchov, Vydmuchov 1859–1905, fol. 95, květen 1866 (digi.archives.cz; nalezeno přes rejstřík F IV 27, snímek 295)",
     "Fara Zebrzydowice Dolne (řk.), Księga małżeństw zawartych, str. 4 (roky 1890–1891), rok 1891 č. 1 – pozdější polský přepis na tiskopisu; foto stránky vloženo do inboxu 18. 12. 2026 (dotaz faře z 3. 12. 2026)"
    ],
@@ -6270,7 +6270,7 @@ window.RODOKMEN = {
    "line": "wilczek",
    "alive": false,
    "sources": [
-    "ZA Opava, NAD 165 Sbírka matrik Severomoravského kraje I, sign. F IV 17, inv. 2745, O Bonkov, Darkov, Fryštát, Mizerov, Nové Město, Ráj, Staré Město, Špluchov, Vydmuchov 1836–1880, str. 52, rok 1865, 1. zápis (digi.archives.cz; číslo snímku doplnit)"
+    "ZA Opava, NAD 165 Sbírka matrik Severomoravského kraje I, sign. F IV 17, inv. 2745, O Bonkov, Darkov, Fryštát, Mizerov, Nové Město, Ráj, Staré Město, Špluchov, Vydmuchov 1836–1880, snímek 53, str. 52, rok 1865, 1. zápis (digi.archives.cz)"
    ],
    "scans": [
     {
@@ -6304,7 +6304,7 @@ window.RODOKMEN = {
    "line": "wilczek",
    "alive": false,
    "sources": [
-    "ZA Opava, NAD 165 Sbírka matrik Severomoravského kraje I, sign. F IV 17, inv. 2745, O Bonkov, Darkov, Fryštát, Mizerov, Nové Město, Ráj, Staré Město, Špluchov, Vydmuchov 1836–1880, str. 52, rok 1865, 1. zápis (digi.archives.cz; číslo snímku doplnit)"
+    "ZA Opava, NAD 165 Sbírka matrik Severomoravského kraje I, sign. F IV 17, inv. 2745, O Bonkov, Darkov, Fryštát, Mizerov, Nové Město, Ráj, Staré Město, Špluchov, Vydmuchov 1836–1880, snímek 53, str. 52, rok 1865, 1. zápis (digi.archives.cz)"
    ],
    "scans": [
     {
@@ -6337,7 +6337,7 @@ window.RODOKMEN = {
    "line": "wilczek",
    "alive": false,
    "sources": [
-    "ZA Opava, NAD 165 Sbírka matrik Severomoravského kraje I, sign. F IV 17, inv. 2745, O Bonkov, Darkov, Fryštát, Mizerov, Nové Město, Ráj, Staré Město, Špluchov, Vydmuchov 1836–1880, str. 52, rok 1865, 1. zápis (digi.archives.cz; číslo snímku doplnit)"
+    "ZA Opava, NAD 165 Sbírka matrik Severomoravského kraje I, sign. F IV 17, inv. 2745, O Bonkov, Darkov, Fryštát, Mizerov, Nové Město, Ráj, Staré Město, Špluchov, Vydmuchov 1836–1880, snímek 53, str. 52, rok 1865, 1. zápis (digi.archives.cz)"
    ],
    "scans": [
     {
@@ -6371,7 +6371,7 @@ window.RODOKMEN = {
    "line": "wilczek",
    "alive": false,
    "sources": [
-    "ZA Opava, NAD 165 Sbírka matrik Severomoravského kraje I, sign. F IV 17, inv. 2745, O Bonkov, Darkov, Fryštát, Mizerov, Nové Město, Ráj, Staré Město, Špluchov, Vydmuchov 1836–1880, str. 52, rok 1865, 1. zápis (digi.archives.cz; číslo snímku doplnit)"
+    "ZA Opava, NAD 165 Sbírka matrik Severomoravského kraje I, sign. F IV 17, inv. 2745, O Bonkov, Darkov, Fryštát, Mizerov, Nové Město, Ráj, Staré Město, Špluchov, Vydmuchov 1836–1880, snímek 53, str. 52, rok 1865, 1. zápis (digi.archives.cz)"
    ],
    "scans": [
     {
